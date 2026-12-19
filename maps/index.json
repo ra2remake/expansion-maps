@@ -1,0 +1,138 @@
+[
+  {
+    "origin": "mix",
+    "path": "75b41b5896122346e85f7be4fb90d550cc942a03ba6f156a7538d26b6015677b.json.gz",
+    "name": "xmp32s8-16",
+    "title": "冰天雪地 · 双出生点 16 人",
+    "hash": "75b41b5896122346e85f7be4fb90d550cc942a03ba6f156a7538d26b6015677b",
+    "theater": "snow",
+    "width": 90,
+    "height": 110,
+    "players": 16,
+    "ore": 1488,
+    "structures": 0,
+    "warnings": [],
+    "status": "standard",
+    "mapMod": "ra2",
+    "modes": [
+      "standard"
+    ],
+    "modeTags": [
+      "meatgrind"
+    ],
+    "triggerCount": 0,
+    "ambientOnly": true,
+    "sourcePack": "ww:expansion-maps",
+    "checksum": "246736222330c2c0789525b71cdcc4f3d984006d60ebfa1aa7d46f935c052c30",
+    "variant": "paired"
+  },
+  {
+    "origin": "mix",
+    "path": "fdabd102a517cf89d3c29e845fb9d3fadec56d70a9a8e404405a5d16269e5834.json.gz",
+    "name": "xmp22s8-16",
+    "title": "北极圈 · 双出生点 16 人",
+    "hash": "fdabd102a517cf89d3c29e845fb9d3fadec56d70a9a8e404405a5d16269e5834",
+    "theater": "snow",
+    "width": 155,
+    "height": 83,
+    "players": 16,
+    "ore": 1129,
+    "structures": 32,
+    "warnings": [],
+    "status": "standard",
+    "mapMod": "ra2",
+    "modes": [
+      "standard",
+      "navalwar"
+    ],
+    "modeTags": [
+      "teamgame",
+      "airwar",
+      "nukewar"
+    ],
+    "triggerCount": 0,
+    "ambientOnly": true,
+    "sourcePack": "ww:expansion-maps",
+    "checksum": "65430fd0eec99096a8719e593617275cff3bfcb021c0c6dd0d53dda4bcc685cf",
+    "variant": "paired"
+  },
+  {
+    "origin": "mix",
+    "path": "d1e9fb314ca2db41b13c55f04384d5a9431d8a87f9d96e328b7ba9b566164c15.json.gz",
+    "name": "xroulette-16",
+    "title": "俄罗斯轮盘 · 双出生点 16 人",
+    "hash": "d1e9fb314ca2db41b13c55f04384d5a9431d8a87f9d96e328b7ba9b566164c15",
+    "theater": "snow",
+    "width": 157,
+    "height": 83,
+    "players": 16,
+    "ore": 1221,
+    "structures": 48,
+    "warnings": [],
+    "status": "standard",
+    "mapMod": "yr",
+    "modes": [
+      "standard"
+    ],
+    "modeTags": [],
+    "triggerCount": 0,
+    "ambientOnly": true,
+    "sourcePack": "ww:expansion-maps",
+    "checksum": "cd129b83c62750109d7136a1feb6826c53e44a8f0453db530619cb4398f37c88",
+    "variant": "paired"
+  },
+  {
+    "origin": "mix",
+    "path": "1103bf1181159cbb2244edcd522e549dfa409e4440a6d908b0538501efd60e4c.json.gz",
+    "name": "xterritor-16",
+    "title": "坚守领土 · 双出生点 16 人",
+    "hash": "1103bf1181159cbb2244edcd522e549dfa409e4440a6d908b0538501efd60e4c",
+    "theater": "temperate",
+    "width": 120,
+    "height": 80,
+    "players": 16,
+    "ore": 1303,
+    "structures": 51,
+    "warnings": [],
+    "status": "standard",
+    "mapMod": "yr",
+    "modes": [
+      "standard"
+    ],
+    "modeTags": [
+      "teamgame"
+    ],
+    "triggerCount": 0,
+    "ambientOnly": true,
+    "sourcePack": "ww:expansion-maps",
+    "checksum": "b9154b0ebfbc96ea3251d76cef9b89f617cfa9286834db716158caa0147bd2aa",
+    "variant": "paired"
+  },
+  {
+    "origin": "mix",
+    "path": "3dacd6f5f0dbf61040636392d5abf4758728f129ac07ac7089f2cf4a9a2bcab4.json.gz",
+    "name": "xmp27t8-16",
+    "title": "长征 · 双出生点 16 人",
+    "hash": "3dacd6f5f0dbf61040636392d5abf4758728f129ac07ac7089f2cf4a9a2bcab4",
+    "theater": "temperate",
+    "width": 120,
+    "height": 143,
+    "players": 16,
+    "ore": 1037,
+    "structures": 4,
+    "warnings": [],
+    "status": "standard",
+    "mapMod": "ra2",
+    "modes": [
+      "standard"
+    ],
+    "modeTags": [
+      "meatgrind"
+    ],
+    "triggerCount": 0,
+    "ambientOnly": true,
+    "sourcePack": "ww:expansion-maps",
+    "checksum": "63b91cf85561e63c34e796db05618d0e7daee50f0a0f6175fab48f1df01d3b20",
+    "variant": "paired"
+  }
+]
